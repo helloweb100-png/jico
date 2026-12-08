@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JICO | Herrería, soldadura y construcción en Acatzingo, Puebla</title>
+<meta name="description" content="Herrería, soldadura y construcción en Acatzingo, Puebla: pérgolas, portones, naves industriales y muebles industriales a la medida. Cotiza por WhatsApp.">
+<meta name="theme-color" content="#060A12">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="JICO">
+<meta property="og:title" content="JICO | Herrería, soldadura y construcción en Acatzingo, Puebla">
+<meta property="og:description" content="Ingeniería que construye el futuro: pérgolas, portones, naves industriales y muebles industriales a la medida.">
+<meta property="og:image" content="assets/logo-oscuro.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "JICO",
+  "description": "Herrería, soldadura y construcción en Acatzingo, Puebla: pérgolas, portones, naves industriales, pérgolas retráctiles automatizadas y muebles industriales a la medida.",
+  "telephone": "+522491124601",
+  "image": "assets/logo-oscuro.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Francisco I. Madero 703",
+    "addressLocality": "Acatzingo",
+    "addressRegion": "Puebla",
+    "addressCountry": "MX"
+  },
+  "sameAs": ["https://www.facebook.com/people/JiCo-Soldadura-Herrer%C3%ADa-y-Construcci%C3%B3n/61587357841362"]
+}
+</script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script defer src="script.js"></script>
+</head>
+<body>
+
+<!-- Símbolos SVG reutilizables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="gear" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="82.76" fill="none" stroke="currentColor" stroke-width="26" stroke-dasharray="16 10"/>
+      <circle cx="100" cy="100" r="66" fill="none" stroke="currentColor" stroke-width="6"/>
+      <circle cx="100" cy="100" r="28" fill="none" stroke="currentColor" stroke-width="6"/>
+      <circle cx="100" cy="100" r="8" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-wa" viewBox="0 0 32 32">
+      <path fill="currentColor" d="M16.04 3C9.4 3 4 8.4 4 15.03c0 2.12.55 4.18 1.6 6L4 28l7.1-1.86a12.02 12.02 0 0 0 4.94 1.06h.01C22.68 27.2 28 21.8 28 15.17 28 8.4 22.68 3 16.04 3Zm0 21.9c-1.77 0-3.5-.48-5.02-1.38l-.36-.21-3.78.99 1.01-3.68-.24-.38a9.86 9.86 0 0 1-1.52-5.2c0-5.46 4.46-9.9 9.94-9.9 5.47 0 9.92 4.44 9.92 9.9 0 5.47-4.45 9.86-9.95 9.86Zm5.45-7.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.23 1.36.2 1.88.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============ CARGADOR ============ -->
+<div id="loader" role="status" aria-label="Cargando JICO">
+  <div class="ld-half ld-half--l"></div>
+  <div class="ld-half ld-half--r"></div>
+  <div class="ld-core">
+    <div class="ld-gearwrap">
+      <svg class="ld-gear" viewBox="0 0 200 200" aria-hidden="true"><use href="#gear"/></svg>
+      <div class="ld-plate"><img src="assets/logo-oscuro.jpg" alt="Logo de JICO" width="72" height="72"></div>
+    </div>
+    <div class="ld-word" aria-hidden="true">JICO</div>
+    <div class="ld-rail" aria-hidden="true"><div class="ld-fill"><span class="ld-tip"><i></i><i></i><i></i><i></i><i></i><i></i></span></div></div>
+    <div class="ld-meta mono"><span class="ld-count">000</span><span class="ld-pct">%</span><span class="ld-text">CALIBRANDO SOPLETE…</span></div>
+  </div>
+</div>
+
+<div class="torch" id="torch" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"><i></i></div>
+<div class="weld" id="weld" aria-hidden="true">
+  <div class="weld__rail"><div class="weld__fill" id="weldFill"></div><div class="weld__tip" id="weldTip"><span></span><span></span><span></span></div></div>
+  <div class="weld__label mono" id="weldLabel">00 / INICIO</div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="hdr" id="hdr">
+  <div class="hdr__in">
+    <a class="brand" href="#inicio" aria-label="JICO, ir al inicio">
+      <span class="brand__plate"><img src="assets/logo-oscuro.jpg" alt="Logo de JICO" width="44" height="44"></span>
+      <span class="brand__txt"><b>JICO</b><small class="mono">HERRERÍA · SOLDADURA · CONSTRUCCIÓN</small></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#pergola">Pérgola retráctil</a>
+      <a href="#celosia">Celosía</a>
+      <a href="#naves">Naves</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#visitanos">Visítanos</a>
+    </nav>
+    <a class="btn btn--primary btn--sm" data-wa="Hola JICO, quiero cotizar un proyecto. Vi su página web." href="#contacto"><svg class="ico"><use href="#i-wa"/></svg><span>Cotiza por WhatsApp</span></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menú móvil">
+    <a href="#servicios" style="--i:0">Servicios</a>
+    <a href="#pergola" style="--i:1">Pérgola retráctil</a>
+    <a href="#celosia" style="--i:2">Celosía</a>
+    <a href="#naves" style="--i:3">Naves</a>
+    <a href="#proceso" style="--i:4">Proceso</a>
+    <a href="#visitanos" style="--i:5">Visítanos</a>
+  </nav>
+  <a class="btn btn--primary" data-wa="Hola JICO, quiero cotizar un proyecto. Vi su página web." href="#contacto" style="--i:6"><svg class="ico"><use href="#i-wa"/></svg><span>Cotiza por WhatsApp</span></a>
+</div>
+
+<main id="top">
+
+<!-- ============ 4.1 HERO ============ -->
+<section class="hero" id="inicio" aria-labelledby="h1" data-label="00 / INICIO">
+  <div class="hero__grid" id="heroGrid" aria-hidden="true"></div>
+  <svg class="hero__gear hero__gear--o" viewBox="0 0 200 200" aria-hidden="true"><use href="#gear"/></svg>
+  <svg class="hero__gear hero__gear--b" viewBox="0 0 200 200" aria-hidden="true"><use href="#gear"/></svg>
+  <canvas class="hero__forja" id="forja" aria-hidden="true"></canvas>
+  <div class="hero__in wrap">
+    <div class="hero__txt">
+      <p class="kick mono rv" data-d="0">HERRERÍA · SOLDADURA · CONSTRUCCIÓN — ACATZINGO, PUEBLA</p>
+      <h1 id="h1"><span class="vh">JICO, herrería, soldadura y construcción en Acatzingo, Puebla. </span><span class="h1vis" id="h1vis" aria-hidden="true">Ingeniería que <em>construye</em> el futuro.</span></h1>
+      <p class="rot rv" data-d="2">Hoy soldamos <span class="rot__w" id="rotW"><b>pérgolas</b></span> para tu proyecto.</p>
+      <p class="lead rv" data-d="3">Fabricamos, soldamos y montamos estructuras en acero a la medida de tu casa, tu comercio o tu industria. Cuéntanos tu idea y la convertimos en una cotización clara.</p>
+      <div class="cta-row rv" data-d="4">
+        <a class="btn btn--primary btn--lg mag" data-wa="Hola JICO, quiero cotizar un proyecto. Vi su página web." href="#contacto"><svg class="ico"><use href="#i-wa"/></svg><span>Quiero mi cotización</span></a>
+        <a class="btn btn--ghost btn--lg" href="#servicios"><span>Ver lo que construimos</span><svg class="ico"><use href="#i-arrow"/></svg></a>
+      </div>
+      <ul class="chips rv" data-d="5">
+        <li>Av. Francisco I. Madero 703, Acatzingo</li>
+        <li>Atención de 8:00 a 18:00</li>
+        <li>Respuesta directa por WhatsApp</li>
+      </ul>
+    </div>
+    <div class="hero__plate">
+      <div class="plate hud" id="plate">
+        <div class="plate__tilt" id="plateTilt">
+          <img src="assets/logo-oscuro.jpg" alt="Logo de JICO: ingeniería que construye el futuro, con engranes y chispas de soldadura" width="900" height="908" fetchpriority="high">
+          <div class="plate__scan"></div>
+        </div>
+      </div>
+      <p class="plate__cap mono">PLACA 01 · JICO · ACERO A LA MEDIDA</p>
+    </div>
+  </div>
+  <a class="scrollhint mono" href="#manifiesto" aria-label="Deslizar hacia abajo"><span>DESLIZA</span><i></i></a>
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>PÉRGOLAS ✦ PORTONES ✦ NAVES INDUSTRIALES ✦ MUEBLES INDUSTRIALES ✦ PÉRGOLA RETRÁCTIL AUTOMATIZADA ✦ HERRERÍA EN GENERAL ✦ SOLDADURA ✦ CONSTRUCCIÓN ✦ </span>
+      <span>PÉRGOLAS ✦ PORTONES ✦ NAVES INDUSTRIALES ✦ MUEBLES INDUSTRIALES ✦ PÉRGOLA RETRÁCTIL AUTOMATIZADA ✦ HERRERÍA EN GENERAL ✦ SOLDADURA ✦ CONSTRUCCIÓN ✦ </span>
+    </div>
+  </div>
+</section>
+<div class="seam" aria-hidden="true"></div>
+
+<!-- ============ 4.2 MANIFIESTO ============ -->
+<section class="manif sticky-sec" id="manifiesto" aria-labelledby="manif-t" data-label="01 / MANIFIESTO" data-scene="manif" style="--h:220vh">
+  <div class="sticky-stage manif__stage">
+    <div class="hero__grid" aria-hidden="true"></div>
+    <div class="manif__word" id="manifWord" aria-hidden="true">ACERO</div>
+    <svg class="manif__frame" id="manifFrame" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
+      <path class="mf" d="M20 70 V20 H70" pathLength="1"/>
+      <path class="mf" d="M930 20 H980 V70" pathLength="1"/>
+      <path class="mf" d="M980 530 V580 H930" pathLength="1"/>
+      <path class="mf" d="M70 580 H20 V530" pathLength="1"/>
+      <path class="mf" d="M110 20 H890" pathLength="1"/>
+      <path class="mf" d="M110 580 H890" pathLength="1"/>
+      <path class="mf mf--o" d="M20 130 V470" pathLength="1"/>
+      <path class="mf mf--o" d="M980 130 V470" pathLength="1"/>
+    </svg>
+    <div class="manif__in wrap">
+      <p class="kick mono" id="manif-t">01 / MANIFIESTO</p>
+      <p class="manif__txt" id="manifTxt">Un portón, una pérgola o una nave no se compran: <strong>se construyen</strong>. Por eso en JICO <strong>medimos</strong> contigo, <strong>soldamos</strong> con precisión y entregamos acero que se ve bien y se queda <strong>firme</strong>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4.3 SERVICIOS ============ -->
+<section class="svc" id="servicios" aria-labelledby="svc-t" data-label="02 / SERVICIOS">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kick mono rv">02 / LO QUE HACEMOS</p>
+      <h2 id="svc-t" class="rv" data-d="1">Cinco formas de que el acero trabaje para ti.</h2>
+    </header>
+    <div class="svc__stack" id="svcStack">
+
+      <article class="card card--b hud" style="--n:0" data-io>
+        <span class="card__num" aria-hidden="true">01</span>
+        <div class="card__art" aria-hidden="true">
+          <svg viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path class="draw" pathLength="1" d="M60 130 H300 V146 H60 Z M80 146 V250 M280 146 V250 M80 210 H280 M96 250 H64 M296 250 H264"/>
+            <path class="draw d2" pathLength="1" d="M335 50 V250 M385 50 V250 M335 100 H385 M335 160 H385 M335 215 H385"/>
+            <path class="draw d3" pathLength="1" d="M110 120 C110 100 150 100 150 120 M200 124 H240 M30 250 H390"/>
+          </svg>
+        </div>
+        <div class="card__body">
+          <p class="kick mono">MUEBLES · 01</p>
+          <h3>Muebles industriales</h3>
+          <p class="card__sub">Interiores y exteriores</p>
+          <p>Muebles industriales para interiores y exteriores: mesas, estantes y mobiliario en acero con carácter, diseñados para tu espacio y listos para el uso diario.</p>
+          <ul class="chips"><li>Interior</li><li>Exterior</li><li>A tu medida</li></ul>
+          <a class="btn btn--primary" data-wa="Hola JICO, me interesa: muebles industriales. ¿Me pueden cotizar?" href="#contacto"><svg class="ico"><use href="#i-wa"/></svg><span>Quiero mi mueble industrial</span></a>
+        </div>
+      </article>
+
+      <article class="card card--o hud" style="--n:1" data-io>
+        <span class="card__num" aria-hidden="true">02</span>
+        <div class="card__art" aria-hidden="true">
+          <svg viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path class="draw" pathLength="1" d="M70 250 V110 M330 250 V110 M50 110 H350 M60 84 H340 M30 250 H370"/>
+            <path class="draw d2" pathLength="1" d="M90 84 V110 M120 84 V110 M150 84 V110 M180 84 V110 M210 84 V110 M240 84 V110 M270 84 V110 M300 84 V110"/>
+            <path class="draw d3" pathLength="1" d="M70 110 L200 40 L330 110 M110 250 L130 200 L150 250 M250 250 L270 200 L290 250"/>
+          </svg>
+        </div>
+        <div class="card__body">
+          <p class="kick mono">PÉRGOLAS · 02</p>
+          <h3>Pérgolas con diseño o celosía</h3>
+          <p class="card__sub">Sombra con estilo.</p>
+          <p>Celosías y diseños que filtran la luz y le dan identidad a tu terraza, patio o fachada.</p>
+          <ul class="chips"><li>Celosía</li><li>Diseño propio</li><li>Terraza y patio</li></ul>
+          <a class="btn btn--primary" data-wa="Hola JICO, me interesa: pérgolas con diseño o celosía. ¿Me pueden cotizar?" href="#contacto"><svg class="ico"><use href="#i-wa"/></svg><span>Quiero mi pérgola</span></a>
+        </div>
+      </article>
+
+      <article class="card card--b hud" style="--n:2" data-io>
+        <span class="card__num" aria-hidden="true">03</span>
+        <div class="card__art" aria-hidden="true">
+          <svg viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path class="draw" pathLength="1" d="M30 250 H370 M60 250 V140 L200 60 L340 140 V250 M60 140 H340"/>
+            <path class="draw d2" pathLength="1" d="M200 60 V140 M130 100 V140 M270 100 V140 M130 140 L200 60 M270 140 L200 60"/>
+            <path class="draw d3" pathLength="1" d="M60 250 L130 140 M340 250 L270 140 M150 250 V190 H250 V250"/>
+          </svg>
+        </div>
+        <div class="card__body">
+          <p class="kick mono">NAVES · 03</p>
+          <h3>Naves industriales</h3>
+          <p class="card__sub">Estructura a tu escala.</p>
+          <p>Estructuras metálicas amplias para producir, almacenar o crecer, pensadas desde el claro y la altura que tu operación necesita.</p>
+          <ul class="chips"><li>Estructura metálica</li><li>Industria</li><li>Comercio</li></ul>
+          <a class="btn btn--primary" data-wa="Hola JICO, me interesa: naves industriales. ¿Me pueden cotizar?" href="#contacto"><svg class="ico"><use href="#i-wa"/></svg><span>Quiero cotizar mi nave</span></a>
+        </div>
+      </article>
+
+      <article class="card card--o hud" style="--n:3" data-io>
+        <span class="card__num" aria-hidden="true">04</span>
+        <div class="card__art" aria-hidden="true">
+          <svg viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path class="draw" pathLength="1" d="M60 250 V60 M340 250 V60 M40 60 H360 M30 250 H370"/>
+            <g class="lamas" stroke-width="2">
+              <rect class="lama" x="72" y="70" width="34" height="70" rx="2"/><rect class="lama" x="106" y="70" width="34" height="70" rx="2"/><rect class="lama" x="140" y="70" width="34" height="70" rx="2"/><rect class="lama" x="174" y="70" width="34" height="70" rx="2"/><rect class="lama" x="208" y="70" width="34" height="70" rx="2"/><rect class="lama" x="242" y="70" width="34" height="70" rx="2"/><rect class="lama" x="276" y="70" width="34" height="70" rx="2"/>
+            </g>
+            <path class="draw d3" pathLength="1" d="M150 250 V200 H250 V250 M170 200 V180 H230 V200"/>
+            <circle class="sunpulse" cx="200" cy="215" r="0" />
+          </svg>
+        </div>
+        <div class="card__body">
+          <p class="kick mono">AUTOMATIZACIÓN · 04</p>
+          <h3>Pérgola retráctil automatizada</h3>
+          <p class="card__sub">Un techo que se abre y se cierra por ti.</p>
+          <p>De forma automática: sombra cuando la quieres, cielo abierto cuando la pides.</p>
+          <ul class="chips"><li>Automatizada</li><li>Retráctil</li><li>Sombra a voluntad</li></ul>
+          <a class="btn btn--primary" data-wa="Hola JICO, me interesa: pérgola retráctil automatizada. ¿Me pueden cotizar?" href="#contacto"><svg class="ico"><use href="#i-wa"/></svg><span>Quiero mi pérgola retráctil</span></a>
+        </div>
+      </article>
+
+      <article class="card card--b hud" style="--n:4" data-io>
+        <span class="card__num" aria-hidden="true">05</span>
+        <div class="card__art" aria-hidden="true">
+          <svg viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path class="draw" pathLength="1" d="M40 250 V70 H360 V250 M30 250 H370 M40 100 H360"/>
+            <g class="gate" stroke-width="2.4">
+              <path d="M60 112 V240 M94 112 V240 M128 112 V240 M162 112 V240 M196 112 V240 M230 112 V240 M264 112 V240 M298 112 V240 M332 112 V240 M60 176 H332"/>
+            </g>
+          </svg>
+        </div>
+        <div class="card__body">
+          <p class="kick mono">HERRERÍA · 05</p>
+          <h3>Portones y herrería en general</h3>
+          <p class="card__sub">Seguridad con estilo.</p>
+          <p>Portones, puertas, rejas, barandales y todo lo que tu espacio pida en herrería.</p>
+          <ul class="chips"><li>Portones</li><li>Herrería en general</li><li>Seguridad con estilo</li></ul>
+          <a class="btn btn--primary" data-wa="Hola JICO, me interesa: portones y herrería en general. ¿Me pueden cotizar?" href="#contacto"><svg class="ico"><use href="#i-wa"/></svg><span>Quiero mi portón</span></a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+<div class="seam" aria-hidden="true"></div>
+
+<!-- ============ 4.4 PÉRGOLA RETRÁCTIL ============ -->
+<section class="perg sticky-sec" id="pergola" aria-labelledby="perg-t" data-label="04 / AUTOMATIZACIÓN" data-scene="perg" style="--h:320vh">
+  <div class="sticky-stage perg__stage">
+    <div class="perg__sun" id="pergSun" aria-hidden="true"></div>
+    <div class="perg__stars" aria-hidden="true"></div>
+    <div class="perg__txt wrap">
+      <p class="kick mono">04 / AUTOMATIZACIÓN</p>
+      <h2 id="perg-t">Sombra cuando quieres. Cielo cuando lo pides.</h2>
+      <p class="lead">Una pérgola retráctil automatizada que se adapta al momento: cerrada te protege; abierta te regala el cielo.</p>
+      <div class="hudp hud" role="group" aria-label="Estado de la pérgola (ilustrativo)">
+        <div class="hudp__row mono"><span>ESTADO</span><b id="pergState">ABIERTA</b></div>
+        <div class="hudp__bar"><i id="pergBar"></i></div>
+        <div class="hudp__row mono"><span id="pergPct">50 %</span><span class="hudp__sun" id="pergSunIco" aria-hidden="true">☀</span></div>
+      </div>
+      <a class="btn btn--primary" data-wa="Hola JICO, quiero cotizar una pérgola retráctil automatizada." href="#contacto"><svg class="ico"><use href="#i-wa"/></svg><span>Quiero mi pérgola automatizada</span></a>
+    </div>
+    <div class="perg__scene" aria-hidden="true">
+      <div class="perg__persp" id="pergPersp">
+        <div class="perg3d" id="perg3d">
+          <div class="pf-floor"></div>
+          <div class="pf-light" id="pergLight"></div>
+          <div class="pf-table"></div><div class="pf-chair c1"></div><div class="pf-chair c2"></div>
+          <div class="pp" style="--x:0px;--y:0px"><i></i><i></i></div>
+          <div class="pp" style="--x:404px;--y:0px"><i></i><i></i></div>
+          <div class="pp" style="--x:0px;--y:404px"><i></i><i></i></div>
+          <div class="pp" style="--x:404px;--y:404px"><i></i><i></i></div>
+          <div class="pb pb-l"></div><div class="pb pb-r"></div><div class="pb pb-f"></div><div class="pb pb-b"></div>
+          <div class="lama" style="--i:0"></div><div class="lama" style="--i:1"></div><div class="lama" style="--i:2"></div>
+          <div class="lama" style="--i:3"></div><div class="lama" style="--i:4"></div><div class="lama" style="--i:5"></div>
+          <div class="lama" style="--i:6"></div><div class="lama" style="--i:7"></div><div class="lama" style="--i:8"></div>
+        </div>
+      </div>
+    </div>
+    <p class="perg__cap mono">Representación ilustrativa del movimiento</p>
+  </div>
+</section>
+
+<!-- ============ 4.5 CELOSÍA ============ -->
+<section class="cel" id="celosia" aria-labelledby="cel-t" data-label="05 / DISEÑO">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kick mono rv">05 / DISEÑO</p>
+      <h2 id="cel-t" class="rv" data-d="1">Celosías que dibujan luz y sombra.</h2>
+      <p class="lead rv" data-d="2">Elige un patrón y mueve la luz: así juega una celosía de acero sobre tu patio, terraza o fachada.</p>
+    </header>
+    <div class="cel__panel rv rv-scale hud" id="celPanel">
+      <div class="cel__light" aria-hidden="true"></div>
+      <svg class="cel__svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Celosía de acero con patrón seleccionable que deja pasar la luz">
+        <defs>
+          <pattern id="p-lineas" width="40" height="40" patternUnits="userSpaceOnUse"><rect x="9" y="0" width="22" height="40" fill="#000"/></pattern>
+          <pattern id="p-rombos" width="64" height="64" patternUnits="userSpaceOnUse"><polygon points="32,6 58,32 32,58 6,32" fill="#000"/></pattern>
+          <pattern id="p-hex" width="72" height="62" patternUnits="userSpaceOnUse"><polygon points="58,31 47,50 25,50 14,31 25,12 47,12" fill="#000"/></pattern>
+          <pattern id="p-ondas" width="60" height="44" patternUnits="userSpaceOnUse"><path d="M-2 22 Q15 0 30 22 T62 22" fill="none" stroke="#000" stroke-width="13"/></pattern>
+          <mask id="m-lineas"><rect width="800" height="450" fill="#fff"/><rect width="800" height="450" fill="url(#p-lineas)"/></mask>
+          <mask id="m-rombos"><rect width="800" height="450" fill="#fff"/><rect width="800" height="450" fill="url(#p-rombos)"/></mask>
+          <mask id="m-hex"><rect width="800" height="450" fill="#fff"/><rect width="800" height="450" fill="url(#p-hex)"/></mask>
+          <mask id="m-ondas"><rect width="800" height="450" fill="#fff"/><rect width="800" height="450" fill="url(#p-ondas)"/></mask>
+          <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16233D"/><stop offset="1" stop-color="#0B1220"/></linearGradient>
+        </defs>
+        <rect class="cel__plate is-on" data-p="lineas" width="800" height="450" fill="url(#steel)" mask="url(#m-lineas)"/>
+        <rect class="cel__plate" data-p="rombos" width="800" height="450" fill="url(#steel)" mask="url(#m-rombos)"/>
+        <rect class="cel__plate" data-p="hex" width="800" height="450" fill="url(#steel)" mask="url(#m-hex)"/>
+        <rect class="cel__plate" data-p="ondas" width="800" height="450" fill="url(#steel)" mask="url(#m-ondas)"/>
+      </svg>
+      <div class="cel__glow" aria-hidden="true"></div>
+    </div>
+    <div class="cel__ctrl rv">
+      <div class="chipsel" role="radiogroup" aria-label="Patrón de celosía" id="celChips">
+        <button type="button" role="radio" aria-checked="true" data-p="lineas" data-n="Líneas">Líneas</button>
+        <button type="button" role="radio" aria-checked="false" data-p="rombos" data-n="Rombos">Rombos</button>
+        <button type="button" role="radio" aria-checked="false" data-p="hex" data-n="Hexágonos">Hexágonos</button>
+        <button type="button" role="radio" aria-checked="false" data-p="ondas" data-n="Ondas">Ondas</button>
+      </div>
+      <a class="btn btn--primary" id="celCta" data-wa="Hola JICO, me gusta el diseño de celosía “Líneas”. Quiero cotizarlo." href="#contacto"><svg class="ico"><use href="#i-wa"/></svg><span>Quiero este diseño</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4.6 NAVES (claro) ============ -->
+<section class="naves sticky-sec light" id="naves" aria-labelledby="nav-t" data-label="06 / ESTRUCTURA" data-scene="naves" style="--h:260vh">
+  <div class="sticky-stage naves__stage">
+    <div class="naves__in wrap">
+      <div class="naves__txt">
+        <p class="kick mono">06 / ESTRUCTURA</p>
+        <h2 id="nav-t">Naves industriales: tu operación, con estructura a la medida.</h2>
+        <p class="lead">Tú pones el claro, la altura y el giro; nosotros lo volvemos acero. Estructuras metálicas pensadas para producir, almacenar y crecer.</p>
+        <ul class="mlist mono"><li>Estructura metálica a la medida</li><li>Cubierta y cerramientos</li><li>Montaje en sitio</li></ul>
+        <a class="btn btn--primary" data-wa="Hola JICO, estoy listo para cotizar mi nave industrial." href="#contacto"><svg class="ico"><use href="#i-wa"/></svg><span>Estoy listo para cotizar mi nave</span></a>
+      </div>
+      <div class="naves__plano hud">
+        <svg viewBox="0 0 800 460" id="bp" role="img" aria-label="Plano de una nave industrial con columnas, armadura, correas, arriostres y cotas de claro, altura y largo">
+          <g fill="none" stroke="#0B1B38" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path class="bp" data-s="0" data-d=".14" pathLength="1" d="M40 400 H760"/>
+            <path class="bp" data-s=".1" data-d=".16" pathLength="1" d="M120 400 V200 M680 400 V200"/>
+            <path class="bp" data-s=".24" data-d=".2" pathLength="1" d="M120 200 L400 90 L680 200"/>
+            <path class="bp" data-s=".34" data-d=".2" pathLength="1" d="M120 200 H680 M400 90 V200 M260 145 V200 M540 145 V200 M260 200 L400 90 M540 200 L400 90"/>
+            <path class="bp dim" data-s=".48" data-d=".2" pathLength="1" d="M180 370 V170 M740 370 V170 M180 170 L460 60 L740 170 M180 370 H740 M120 200 L180 170 M680 200 L740 170 M400 90 L460 60 M120 400 L180 370 M680 400 L740 370"/>
+            <path class="bp" data-s=".6" data-d=".14" pathLength="1" stroke-width="2" d="M190 173 l-8 -10 M260 145 l-8 -10 M330 118 l-8 -10 M470 118 l8 -10 M540 145 l8 -10 M610 173 l8 -10 M190 160 H610 M300 120 H500"/>
+            <path class="bp" data-s=".72" data-d=".14" pathLength="1" stroke-width="1.8" d="M120 400 L180 170 M180 370 L120 200 M680 400 L740 170 M740 370 L680 200"/>
+          </g>
+          <g fill="none" stroke="#F28A1E" stroke-width="2.4" stroke-linecap="round">
+            <path class="bp" data-s=".82" data-d=".1" pathLength="1" d="M120 432 H680 M120 422 V442 M680 422 V442"/>
+            <path class="bp" data-s=".88" data-d=".1" pathLength="1" d="M70 400 V90 M60 400 H80 M60 90 H80"/>
+            <path class="bp" data-s=".93" data-d=".07" pathLength="1" d="M694 410 L754 380 M690 400 L702 420 M750 370 L762 390"/>
+          </g>
+          <g class="bp-t" font-family="JetBrains Mono, monospace" font-size="13" letter-spacing="2" fill="#F28A1E">
+            <text x="400" y="454" text-anchor="middle">TU CLARO</text>
+            <text transform="translate(52 250) rotate(-90)" text-anchor="middle">TU ALTURA</text>
+            <text x="752" y="440" text-anchor="end">LARGO A TU MEDIDA</text>
+          </g>
+          <circle id="bpDot" r="6" fill="#F28A1E" cx="40" cy="400"><animate attributeName="opacity" values="1;.4;1" dur=".5s" repeatCount="indefinite"/></circle>
+        </svg>
+        <div class="titleblock">
+          <img src="assets/logo.png" alt="Logo de JICO en el cajetín del plano" width="96" height="96" loading="lazy">
+          <dl class="mono"><div><dt>PROYECTO</dt><dd>NAVE INDUSTRIAL</dd></div><div><dt>EMPRESA</dt><dd>JICO</dd></div><div><dt>ESCALA</dt><dd>A TU MEDIDA</dd></div></dl>
+        </div>
+        <figure class="polaroid">
+          <div class="polaroid__img"><img src="https://images.unsplash.com/photo-1509024368907-57294758cfc5?auto=format&fit=crop&w=800&q=70" alt="Estructura metálica de acero contra el cielo" loading="lazy" onerror="this.remove()"></div>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4.7 TRABAJO REAL ============ -->
+<section class="expand sticky-sec" id="trabajo" aria-labelledby="trab-t" data-label="07 / TRABAJO REAL" data-scene="expand" style="--h:260vh">
+  <div class="sticky-stage expand__stage">
+    <div class="expand__frame" id="expFrame">
+      <img id="expImg" src="assets/img/03-799172791-122133389115245261-15549393042.jpg" alt="Cubierta de lámina acanalada galvanizada con estructura metálica sobre una azotea, trabajo real de JICO" loading="lazy">
+      <div class="expand__shade"></div>
+      <div class="hot" style="--x:24%;--y:58%"><i></i><span class="mono">LÁMINA ACANALADA</span></div>
+      <div class="hot" style="--x:66%;--y:40%"><i></i><span class="mono">REMATE GALVANIZADO</span></div>
+      <div class="hot" style="--x:44%;--y:82%"><i></i><span class="mono">ESTRUCTURA METÁLICA</span></div>
+      <div class="expand__cap wrap">
+        <p class="kick mono">07 / TRABAJO REAL</p>
+        <h2 id="trab-t">Así se ve el acero cuando está bien hecho.</h2>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="trab-after wrap">
+  <p class="rv">Más proyectos en nuestra <a href="https://www.facebook.com/people/JiCo-Soldadura-Herrer%C3%ADa-y-Construcci%C3%B3n/61587357841362" target="_blank" rel="noopener">página de Facebook</a>.</p>
+  <a class="btn btn--primary rv" data-d="1" data-wa="Hola JICO, quiero un trabajo como el que vi en su página web." href="#contacto"><svg class="ico"><use href="#i-wa"/></svg><span>Quiero un trabajo así</span></a>
+  <small class="mono rv" data-d="2">Foto: archivo de JICO</small>
+</div>
+
+<!-- ============ 4.8 INTERIOR / EXTERIOR ============ -->
+<section class="ie" id="interior-exterior" aria-labelledby="ie-t" data-label="08 / MUEBLES Y PORTONES">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kick mono rv">08 / MUEBLES Y PORTONES</p>
+      <h2 id="ie-t" class="rv" data-d="1">Adentro o afuera, el acero se adapta.</h2>
+    </header>
+    <div class="cmp rv hud" id="cmp" style="--pos:50%">
+      <div class="cmp__layer cmp__int" role="img" aria-label="Escena interior: loft con mesa industrial de patas tubulares, estante de tubos y lámpara colgante">
+        <svg viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><linearGradient id="wallI" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1410"/><stop offset=".7" stop-color="#2b1c10"/><stop offset="1" stop-color="#4a2a0e"/></linearGradient>
+          <radialGradient id="lampG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFB454" stop-opacity=".55"/><stop offset="1" stop-color="#FFB454" stop-opacity="0"/></radialGradient></defs>
+          <rect width="1000" height="600" fill="url(#wallI)"/>
+          <rect y="470" width="1000" height="130" fill="#120d08"/>
+          <g stroke="#F28A1E" stroke-opacity=".12"><path d="M0 100H1000M0 200H1000M0 300H1000M0 400H1000"/></g>
+          <g class="lamp"><path d="M500 0V150" stroke="#C9D2DF" stroke-width="3"/><path d="M460 190 Q500 130 540 190 Z" fill="#C9D2DF"/><ellipse cx="500" cy="196" rx="34" ry="8" fill="#FFE3B0"/><circle cx="500" cy="300" r="170" fill="url(#lampG)"/></g>
+          <g fill="none" stroke="#C9D2DF" stroke-width="7" stroke-linecap="round">
+            <path d="M380 330H640M392 346H628" /><path d="M404 346L392 470M616 346L628 470M404 410H616"/>
+          </g>
+          <rect x="380" y="322" width="260" height="12" fill="#5a6a85"/>
+          <g fill="none" stroke="#C9D2DF" stroke-width="6" stroke-linecap="round"><path d="M700 200V470M770 200V470M700 260H770M700 340H770M700 420H770"/></g>
+          <rect x="706" y="226" width="58" height="34" fill="#F28A1E" opacity=".7"/><rect x="706" y="306" width="30" height="34" fill="#3B8CFF" opacity=".6"/><rect x="722" y="386" width="40" height="34" fill="#FFB454" opacity=".5"/>
+        </svg>
+        <span class="cmp__lbl cmp__lbl--l mono">INTERIOR</span>
+      </div>
+      <div class="cmp__layer cmp__ext" id="cmpExt" role="img" aria-label="Escena exterior: atardecer con pérgola, banca de acero y luces de cuerda">
+        <svg viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><linearGradient id="skyE" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset=".55" stop-color="#16345F"/><stop offset="1" stop-color="#F28A1E"/></linearGradient></defs>
+          <rect width="1000" height="600" fill="url(#skyE)"/>
+          <circle cx="780" cy="420" r="70" fill="#FFB454" opacity=".8"/>
+          <rect y="470" width="1000" height="130" fill="#0a111d"/>
+          <g fill="none" stroke="#C9D2DF" stroke-width="8" stroke-linecap="round">
+            <path d="M330 470V190M690 470V190M300 190H720"/>
+          </g>
+          <g stroke="#C9D2DF" stroke-width="6"><path d="M330 150V190M360 150V190M390 150V190M420 150V190M450 150V190M480 150V190M510 150V190M540 150V190M570 150V190M600 150V190M630 150V190M660 150V190M690 150V190"/></g>
+          <path d="M330 150H690" stroke="#C9D2DF" stroke-width="8"/>
+          <path d="M330 200 Q510 260 690 200" fill="none" stroke="#FFE3B0" stroke-width="2"/>
+          <g class="bulbs" fill="#FFE3B0"><circle cx="390" cy="224" r="6"/><circle cx="450" cy="238" r="6"/><circle cx="510" cy="242" r="6"/><circle cx="570" cy="238" r="6"/><circle cx="630" cy="224" r="6"/></g>
+          <g fill="none" stroke="#C9D2DF" stroke-width="7" stroke-linecap="round"><path d="M410 400H610M420 370H600M430 400V470M600 400V470"/></g>
+        </svg>
+        <span class="cmp__lbl cmp__lbl--r mono">EXTERIOR</span>
+      </div>
+      <div class="cmp__handle" id="cmpHandle" role="slider" tabindex="0" aria-label="Comparar interior y exterior" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-orientation="horizontal"><span></span></div>
+    </div>
+    <ul class="chips chips--c rv"><li>Mesas</li><li>Estantes</li><li>Bancas y mobiliario de patio</li></ul>
+    <p class="center rv">A tu medida: cuéntanos qué imaginas.</p>
+    <p class="center rv"><a class="btn btn--primary" data-wa="Hola JICO, quiero contarles qué mueble o portón imagino para mi espacio." href="#contacto"><svg class="ico"><use href="#i-wa"/></svg><span>Cuéntanos qué imaginas</span></a></p>
+  </div>
+</section>
+
+<!-- ============ 4.9 PROCESO (claro) ============ -->
+<section class="proc light" id="proceso" aria-labelledby="proc-t" data-label="09 / PROCESO" data-scene="proc">
+  <div class="proc__stage">
+    <div class="wrap proc__head">
+      <p class="kick mono rv">09 / PROCESO</p>
+      <h2 id="proc-t" class="rv" data-d="1">Del plano al montaje, sin vueltas.</h2>
+    </div>
+    <div class="proc__vp">
+      <ol class="proc__track" id="procTrack">
+        <li class="step rv"><span class="step__n" aria-hidden="true">01</span><h3>Platicamos tu idea</h3><p>Cuéntanos qué necesitas por WhatsApp o visítanos.</p></li>
+        <li class="step rv" data-d="1"><span class="step__n" aria-hidden="true">02</span><h3>Medimos y planeamos</h3><p>Definimos medidas, diseño y materiales.</p></li>
+        <li class="step rv" data-d="2"><span class="step__n" aria-hidden="true">03</span><h3>Cotizamos sin vueltas</h3><p>Te explicamos alcance y costo de forma clara.</p></li>
+        <li class="step step--img rv" data-d="3"><span class="step__n" aria-hidden="true">04</span><h3>Fabricamos y soldamos</h3><p>Cortamos, armamos y soldamos tu estructura.</p>
+          <div class="step__ph"><img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=900&q=70" alt="Soldador trabajando una pieza de metal con chispas" loading="lazy" onerror="this.remove()"></div></li>
+        <li class="step rv" data-d="4"><span class="step__n" aria-hidden="true">05</span><h3>Instalamos y entregamos</h3><p>Montamos en sitio y revisamos contigo el resultado.</p></li>
+      </ol>
+      <div class="proc__cord" aria-hidden="true"><i id="procCord"></i><b id="procSpark"></b></div>
+    </div>
+    <div class="wrap proc__cta">
+      <a class="btn btn--primary rv" data-wa="Hola JICO, quiero empezar con una plática sobre mi proyecto." href="#contacto"><svg class="ico"><use href="#i-wa"/></svg><span>Empecemos por una plática</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4.10 DISCIPLINAS ============ -->
+<section class="disc" id="disciplinas" aria-labelledby="disc-t" data-label="10 / EQUIPO">
+  <div class="disc__bg" aria-hidden="true"><img src="https://images.unsplash.com/photo-1455165814004-1126a7199f9b?auto=format&fit=crop&w=1400&q=60" alt="" loading="lazy" onerror="this.remove()"></div>
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kick mono rv">10 / NUESTRO EQUIPO</p>
+      <h2 id="disc-t" class="rv" data-d="1">Cinco disciplinas. Un solo equipo.</h2>
+    </header>
+    <div class="bento" id="bento">
+      <article class="tile tile--b t1 rv"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 10h32M8 38h32M24 10v28M14 24h-6M40 24h-6"/></svg><h3>Herrería</h3><p>Cortamos, doblamos y armamos cada pieza a la medida.</p></article>
+      <article class="tile tile--o t2 rv" data-d="1"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l4 14 14 2-12 8 4 16-10-10-10 10 4-16L6 20l14-2z"/></svg><h3>Soldadura</h3><p>Cordones limpios y firmes: la unión que sostiene todo.</p></article>
+      <article class="tile tile--b t3 rv" data-d="2"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 42V16l16-8 16 8v26M8 42h32M16 42V26h16v16M24 26v16"/></svg><h3>Construcción</h3><p>De la estructura a la obra terminada, en un solo equipo.</p></article>
+      <article class="tile tile--o t4 rv" data-d="3"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 38h30M8 38v-8h18v8M26 30l10-16 6 5-8 14M12 44a3 3 0 1 0 0-.1M28 44a3 3 0 1 0 0-.1"/></svg><h3>Maquinaria</h3><p>Apoyo de maquinaria para que la obra avance.</p></article>
+      <article class="tile tile--b t5 rv" data-d="4"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16" stroke-dasharray="5 3.4"/><circle cx="24" cy="24" r="9"/><circle cx="24" cy="24" r="2.5"/></svg><h3>Ingeniería</h3><p>Planeamos antes de cortar: medidas, cargas y detalles bien pensados.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4.11 FAQ (claro) ============ -->
+<section class="faq light" id="faq" aria-labelledby="faq-t" data-label="11 / DUDAS">
+  <div class="wrap wrap--s">
+    <header class="sec-head">
+      <p class="kick mono rv">11 / DUDAS</p>
+      <h2 id="faq-t" class="rv" data-d="1">Lo que casi todos preguntan.</h2>
+    </header>
+    <div class="acc rv">
+      <details><summary>¿Cómo pido una cotización?<i aria-hidden="true"></i></summary><div class="acc__b"><div><p>Escríbenos por WhatsApp con lo que necesitas: qué quieres construir, medidas aproximadas y dónde. También puedes usar el cotizador de esta página: abre el chat con tu mensaje listo.</p></div></div></details>
+      <details><summary>¿Hacen trabajos a la medida?<i aria-hidden="true"></i></summary><div class="acc__b"><div><p>Sí. Muebles industriales, pérgolas, portones y naves se planean según tu espacio y tu idea.</p></div></div></details>
+      <details><summary>¿Trabajan para casa y para negocio?<i aria-hidden="true"></i></summary><div class="acc__b"><div><p>Atendemos proyectos de casa, comercio e industria: desde un portón hasta una nave industrial.</p></div></div></details>
+      <details><summary>¿Qué información me conviene tener a la mano?<i aria-hidden="true"></i></summary><div class="acc__b"><div><p>Una idea de lo que quieres, medidas aproximadas y fotos del lugar. Si no las tienes, lo vemos juntos.</p></div></div></details>
+      <details><summary>¿Dónde están y en qué horario atienden?<i aria-hidden="true"></i></summary><div class="acc__b"><div><p>Av. Francisco I. Madero No. 703, Acatzingo, Puebla. Atendemos de 8:00 a 18:00.</p></div></div></details>
+    </div>
+    <p class="center rv"><a class="btn btn--primary" data-wa="Hola JICO, tengo una duda sobre un proyecto." href="#contacto"><svg class="ico"><use href="#i-wa"/></svg><span>Resolvamos tu duda por WhatsApp</span></a></p>
+  </div>
+</section>
+
+<!-- ============ 4.12 VISÍTANOS ============ -->
+<section class="vis" id="visitanos" aria-labelledby="vis-t" data-label="12 / UBICACIÓN">
+  <div class="wrap vis__grid">
+    <div class="vis__card hud rv rv-left">
+      <p class="kick mono">12 / UBICACIÓN</p>
+      <h2 id="vis-t">Ven a conocernos.</h2>
+      <address>
+        <p><span class="mono">DIRECCIÓN</span>Av. Francisco I. Madero No. 703, Acatzingo, Puebla</p>
+        <p><span class="mono">HORARIO</span>Atención de 8:00 a 18:00</p>
+        <p><span class="mono">TELÉFONO</span><a href="tel:+522491124601">+52 249 112 4601</a></p>
+        <p><span class="mono">FACEBOOK</span><a href="https://www.facebook.com/people/JiCo-Soldadura-Herrer%C3%ADa-y-Construcci%C3%B3n/61587357841362" target="_blank" rel="noopener">JiCo Soldadura, Herrería y Construcción</a></p>
+      </address>
+      <div class="cta-row">
+        <a class="btn btn--primary" href="https://www.google.com/maps/search/?api=1&query=Av.+Francisco+I.+Madero+703+Acatzingo+Puebla" target="_blank" rel="noopener"><span>Cómo llegar</span><svg class="ico"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--ghost" href="tel:+522491124601"><span>Llamar ahora</span></a>
+      </div>
+    </div>
+    <div class="vis__map hud rv rv-scale">
+      <iframe title="Mapa de la ubicación de JICO en Acatzingo, Puebla" src="https://www.google.com/maps?q=Av.+Francisco+I.+Madero+703,+Acatzingo,+Puebla&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4.13 CTA FINAL + COTIZADOR ============ -->
+<section class="fin" id="contacto" aria-labelledby="fin-t" data-label="13 / COTIZA">
+  <svg class="hero__gear hero__gear--o fin__g1" viewBox="0 0 200 200" aria-hidden="true"><use href="#gear"/></svg>
+  <svg class="hero__gear hero__gear--b fin__g2" viewBox="0 0 200 200" aria-hidden="true"><use href="#gear"/></svg>
+  <div class="wrap">
+    <div class="fin__band">
+      <p class="kick mono rv">13 / COTIZA</p>
+      <h2 id="fin-t" class="rv" data-d="1">Tu proyecto ya tiene estructura. Falta construirlo.</h2>
+      <p class="rv" data-d="2"><a class="btn btn--primary btn--xl mag" data-wa="Hola JICO, estoy listo para empezar mi proyecto. Vi su página web." href="#cotizador"><svg class="ico"><use href="#i-wa"/></svg><span>Estoy listo, hablemos</span></a></p>
+    </div>
+    <div class="qf rv" id="cotizador">
+      <div class="qf__top"><img src="assets/logo.png" alt="Logo de JICO" width="64" height="64" loading="lazy"><div><p class="mono">COTIZADOR EN 3 PASOS</p><div class="qf__bar" aria-hidden="true"><i id="qfBar"></i></div></div></div>
+      <form id="qForm" novalidate>
+        <fieldset class="qs is-active" data-step="1">
+          <legend>Paso 1 · ¿Qué necesitas?</legend>
+          <div class="qopts">
+            <label><input type="radio" name="servicio" value="Muebles industriales"><span>Muebles industriales</span></label>
+            <label><input type="radio" name="servicio" value="Pérgola con diseño o celosía"><span>Pérgola con diseño o celosía</span></label>
+            <label><input type="radio" name="servicio" value="Nave industrial"><span>Nave industrial</span></label>
+            <label><input type="radio" name="servicio" value="Pérgola retráctil automatizada"><span>Pérgola retráctil automatizada</span></label>
+            <label><input type="radio" name="servicio" value="Portón o herrería en general"><span>Portón o herrería en general</span></label>
+            <label><input type="radio" name="servicio" value="Otro proyecto"><span>Otro proyecto</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="qs" data-step="2">
+          <legend>Paso 2 · ¿Dónde será?</legend>
+          <div class="qopts qopts--3">
+            <label><input type="radio" name="ubicacion" value="Interior"><span>Interior</span></label>
+            <label><input type="radio" name="ubicacion" value="Exterior"><span>Exterior</span></label>
+            <label><input type="radio" name="ubicacion" value="Industria u obra"><span>Industria u obra</span></label>
+          </div>
+          <label class="fld"><span>Colonia o localidad</span><input type="text" name="colonia" autocomplete="address-level3" placeholder="Ej. Centro, Acatzingo"></label>
+        </fieldset>
+        <fieldset class="qs" data-step="3">
+          <legend>Paso 3 · Casi listo</legend>
+          <label class="fld"><span>Tu nombre *</span><input type="text" name="nombre" autocomplete="name" required placeholder="¿Cómo te llamas?"></label>
+          <label class="fld"><span>Detalles (opcional)</span><textarea name="detalles" rows="3" placeholder="Medidas aproximadas, qué imaginas, fotos que enviarás…"></textarea></label>
+        </fieldset>
+        <p class="qerr" id="qErr" role="alert" aria-live="polite"></p>
+        <div class="qbtns">
+          <button type="button" class="btn btn--ghost" id="qBack" hidden><span>Atrás</span></button>
+          <button type="button" class="btn btn--primary" id="qNext"><span>Siguiente</span><svg class="ico"><use href="#i-arrow"/></svg></button>
+          <button type="submit" class="btn btn--primary" id="qSend" hidden><svg class="ico"><use href="#i-wa"/></svg><span>Enviar mi proyecto por WhatsApp</span></button>
+        </div>
+        <p class="qnote" id="qNote" hidden>El envío por WhatsApp estará disponible muy pronto. Mientras tanto puedes llamarnos al +52 249 112 4601.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ 4.14 FOOTER ============ -->
+<footer class="ftr" aria-labelledby="ftr-t">
+  <div class="wrap ftr__grid">
+    <div class="ftr__brand">
+      <img src="assets/logo-oscuro.jpg" alt="Logo de JICO" width="64" height="64" loading="lazy">
+      <p id="ftr-t">Ingeniería que construye el futuro.</p>
+    </div>
+    <nav aria-label="Pie de página"><h3 class="mono">NAVEGACIÓN</h3><a href="#servicios">Servicios</a><a href="#pergola">Pérgola retráctil</a><a href="#celosia">Celosía</a><a href="#naves">Naves</a><a href="#proceso">Proceso</a><a href="#visitanos">Visítanos</a></nav>
+    <div class="ftr__c"><h3 class="mono">CONTACTO</h3><p>Av. Francisco I. Madero No. 703, Acatzingo, Puebla</p><p>Atención de 8:00 a 18:00</p><p><a href="tel:+522491124601">+52 249 112 4601</a></p><p><a href="https://www.facebook.com/people/JiCo-Soldadura-Herrer%C3%ADa-y-Construcci%C3%B3n/61587357841362" target="_blank" rel="noopener">Facebook</a></p></div>
+    <div><a class="btn btn--primary" data-wa="Hola JICO, quiero cotizar un proyecto. Vi su página web." href="#contacto"><svg class="ico"><use href="#i-wa"/></svg><span>Quiero mi cotización</span></a></div>
+  </div>
+  <div class="ftr__word" id="ftrWord" aria-hidden="true">JICO</div>
+  <p class="ftr__legal mono">© 2026 JICO Herrería, Soldadura y Construcción · Acatzingo, Puebla</p>
+</footer>
+
+<a class="wa-float" id="waFloat" data-wa="Hola JICO, vi su página web y quiero información." href="#contacto" aria-label="Escribir por WhatsApp a JICO">
+  <span class="wa-float__tag">¿Hablamos?</span>
+  <span class="wa-float__btn"><svg><use href="#i-wa"/></svg></span>
+</a>
+
+</body>
+</html>
